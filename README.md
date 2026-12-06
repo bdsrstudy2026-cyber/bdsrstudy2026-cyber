@@ -48,5 +48,5 @@ Vengo de varios años en operaciones y análisis de datos, y ahora construyo apl
 
 ## 📫 Contacto
 
-- LinkedIn: [Perfil-Linkedin](www.linkedin.com/in/brayan-sierra-dev)
+- LinkedIn: [linkedin.com/in/brayan-sierra-dev](https://www.linkedin.com/in/brayan-sierra-dev/)
 - Correo: bdsierra88@gmail.com
